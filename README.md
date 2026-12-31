@@ -1,64 +1,91 @@
-## Olá, seja bem vindo! :wave: ![](https://komarev.com/ghpvc/?username=ROGER-UFRGS&label=VISITANTE)
+<!-- README de perfil — sem dependências de serviços externos para imagens ou estatísticas. -->
+<p align="center">
+  <img src="assets/capa.svg" alt="Roger Moraes de Moura — Desenvolvimento de sistemas, infraestrutura e segurança da informação" width="100%" />
+</p>
 
-  
-  #### Sobre mim
- Atualmente, atuo como servidor público na Universidade Federal do Rio Grande do Sul (UFRGS), desempenhando a função de Técnico em Sistemas da Informação.
- Apesar de minha posição estável, estou em busca de oportunidades adicionais para expandir minha experiência e conhecimento na área de tecnologia da informação. Estou aberto a trabalhos como freelancer e projetos voluntários que possam enriquecer ainda mais minha   
- bagagem profissional.
+<p align="center">
+  <a href="https://www.linkedin.com/in/rogermoraesdemoura/">LinkedIn</a> ·
+  <a href="mailto:roger.moura@ufrgs.br?subject=Contato%20via%20GitHub">E-mail</a> ·
+  <a href="https://wa.link/3co9ze">WhatsApp</a>
+</p>
 
- Minha paixão pela tecnologia e minha sede por aprendizado me impulsionam a explorar novos desafios e a me manter atualizado com as tendências e avanços do setor. Estou comprometido em oferecer soluções de qualidade e contribuir de forma significativa para os projetos 
- nos quais me envolvo.
+### Sobre mim
 
-Agradeço pela oportunidade de compartilhar um pouco da minha trajetória. Estou animado com as possibilidades que o futuro reserva e sigo motivado a evoluir continuamente.
+Sou **Técnico em Sistemas da Informação na Universidade Federal do Rio Grande do Sul (UFRGS)** e graduado em **Análise e Desenvolvimento de Sistemas** pelo IFRS.
 
-  ---
- 
-  ### Formação
- 
-  Sou formado em Análise e Desenvolvimento de Sistemas, e desde então, tenho embarcado em uma jornada apaixonante pelo vasto mundo da tecnologia.
-  Durante minha graduação, mergulhei fundo no estudo de programação, desenvolvimento de software e análise de sistemas, adquirindo uma base sólida de conhecimento e habilidades.
-  Hoje, estou em busca de novas oportunidades para aplicar e expandir o que aprendi. Estou aberto a trabalhos como freelancer e projetos voluntários na área de tecnologia da informação, 
-  ansioso para agregar mais experiências e conhecimentos à minha jornada profissional.
-  
-  - [ ] Técnico em Eletrônica **( Em andamento )**
-  - [x] Técnico em Informática ( Faculdades QI )
-  - [X] Superior em Análise e Desenvolvimento de Sistemas ( IFRS ) 
-  - [X] Especialização em Desenvolvimento De Sistemas Java ( Faculdade foz do Iguaçu )
-  - [x] Cursos Alura [Certificados](https://cursos.alura.com.br/user/rogermoraes/fullCertificate/8afe7323856249c73fe99086157110e2) 
-  - [X] Perfil [Udemy](https://www.udemy.com/user/roger-moraes-de-moura/) 
-  - [x] Perfil [BeeCrowd](https://judge.beecrowd.com/pt/profile/287838)
-  - [x] Perfil [HackerHANK](https://www.hackerrank.com/rogermoraes2016) 
-  
-  
-  ---
-  
-  ### Contato
-  
-  WHATSAPP | E_MAIL | LINKEDIN
-  :---: | :---: | :---: 
-<a href="https://wa.link/3co9ze"><img src="https://icongr.am/simple/whatsapp.svg?size=48&color=colored=false" alt="WhatsApp"/></a>|<a href="mailto:roger.moura@ufrgs.br?subject=Contato via GitHub"><img src="https://icongr.am/entypo/email.svg?size=48&color=colored=false" alt="Email" /></a>|<a href="https://www.linkedin.com/in/rogermoraesdemoura/"><img src="https://icongr.am/entypo/linkedin.svg?size=48&color=colored=false" alt="Email" /></a>
+Atuo com desenvolvimento e manutenção de aplicações, bancos de dados, automação e infraestrutura de TI. Tenho interesse especial em **engenharia de software, segurança da informação, integração de sistemas e soluções que resolvam problemas reais**.
 
+Estou aberto a **projetos freelancer, colaborações técnicas e iniciativas voluntárias**.
 
-  ---
-  
-  ### Técnologias
-  
-  
-  <img src="https://icongr.am/devicon/css3-plain.svg?size=32&color=currentColor" title="CSS" />&nbsp;&nbsp;&nbsp;
-  <img src="https://icongr.am/devicon/html5-plain.svg?size=32&color=currentColor" title="HTML5" />&nbsp;&nbsp;&nbsp;
-  <img src="https://icongr.am/simple/javascript.svg?size=32&color=colored=false" title="JAVASCRIPT" />&nbsp;&nbsp;&nbsp;
-  <img src="https://icongr.am/simple/jquery.svg?size=32&color=colored=false" title="JQUERY"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://icongr.am/simple/react.svg?size=32&color=colored=false" title="REACT" />&nbsp;&nbsp;&nbsp;
-  <img src="https://icongr.am/simple/sass.svg?size=32&color=colored=false" title="SASS"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://icongr.am/simple/java.svg?size=32&color=colored=false" title="JAVA"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://icongr.am/simple/spring.svg?size=32&color=colored=false" title="SPRING"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://icongr.am/simple/github.svg?size=32&color=colored=false" title="GITHUB"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://icongr.am/simple/git.svg?size=32&color=colored=false" title="GIT"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://icongr.am/simple/microsoftexcel.svg?size=32&color=colored=false" title="EXCEL"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://icongr.am/simple/mysql.svg?size=32&color=colored=false" title="MYSQL"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://icongr.am/simple/powershell.svg?size=32&color=colored=false" title="POWERSHELL"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://icongr.am/simple/linux.svg?size=32&color=colored=false" title="LINUX"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://icongr.am/simple/windows.svg?size=32&color=colored=false" title="WINDOWS"/>&nbsp;&nbsp;&nbsp;
-  <img src="https://icongr.am/simple/wordpress.svg?size=32&color=colored=false" title="WORDPRESS"/>&nbsp;&nbsp;&nbsp;
-  
+### Áreas de atuação
 
+| Desenvolvimento de sistemas | Infraestrutura e operações | Segurança e qualidade |
+|:--|:--|:--|
+| Aplicações web, APIs e integração de serviços | Linux, Windows e administração de ambientes | Controle de acesso e boas práticas de segurança |
+| PHP/Laravel e Java/Spring Boot | Redes, troubleshooting e automação | Testes, manutenção e evolução de sistemas |
+| Modelagem e consultas em bancos relacionais | Git, scripts e implantação de aplicações | Documentação e rastreabilidade de alterações |
+
+## Tecnologias e ferramentas
+
+### Backend e bancos de dados
+
+<p>
+  <img src="assets/skills/php.svg" alt="PHP" width="132" height="34" />
+  <img src="assets/skills/laravel.svg" alt="Laravel" width="132" height="34" />
+  <img src="assets/skills/java.svg" alt="Java" width="132" height="34" />
+  <img src="assets/skills/spring.svg" alt="Spring" width="132" height="34" />
+  <img src="assets/skills/mysql.svg" alt="MySQL" width="132" height="34" />
+</p>
+
+### Frontend
+
+<p>
+  <img src="assets/skills/html5.svg" alt="HTML5" width="132" height="34" />
+  <img src="assets/skills/css3.svg" alt="CSS3" width="132" height="34" />
+  <img src="assets/skills/javascript.svg" alt="JavaScript" width="132" height="34" />
+  <img src="assets/skills/react.svg" alt="React" width="132" height="34" />
+  <img src="assets/skills/jquery.svg" alt="jQuery" width="132" height="34" />
+  <img src="assets/skills/sass.svg" alt="Sass" width="132" height="34" />
+</p>
+
+### Infraestrutura e ferramentas
+
+<p>
+  <img src="assets/skills/git.svg" alt="Git" width="132" height="34" />
+  <img src="assets/skills/github.svg" alt="GitHub" width="132" height="34" />
+  <img src="assets/skills/linux.svg" alt="Linux" width="132" height="34" />
+  <img src="assets/skills/windows.svg" alt="Windows" width="132" height="34" />
+  <img src="assets/skills/powershell.svg" alt="PowerShell" width="132" height="34" />
+  <img src="assets/skills/wordpress.svg" alt="WordPress" width="132" height="34" />
+  <img src="assets/skills/excel.svg" alt="Excel" width="132" height="34" />
+</p>
+
+> As tecnologias acima representam ferramentas com as quais tenho experiência ou contato profissional. Os ícones são arquivos SVG mantidos neste repositório, não serviços externos.
+
+### Formação
+
+| Formação | Instituição | Situação |
+|:--|:--|:--|
+| Análise e Desenvolvimento de Sistemas | IFRS | Concluída |
+| Especialização em Desenvolvimento de Sistemas Java | Faculdade Foz do Iguaçu | Concluída |
+| Técnico em Informática | Faculdades QI | Concluída |
+| Técnico em Eletrônica | — | Em andamento |
+
+### Aprendizado contínuo
+
+- [Certificados Alura](https://cursos.alura.com.br/user/rogermoraes/fullCertificate/8afe7323856249c73fe99086157110e2)
+- [Cursos na Udemy](https://www.udemy.com/user/roger-moraes-de-moura/)
+- [Perfil no Beecrowd](https://judge.beecrowd.com/pt/profile/287838)
+- [Perfil no HackerRank](https://www.hackerrank.com/rogermoraes2016)
+
+### Contato
+
+Se você tem um projeto, uma oportunidade de colaboração ou deseja conversar sobre tecnologia, entre em contato:
+
+- **E-mail:** [roger.moura@ufrgs.br](mailto:roger.moura@ufrgs.br?subject=Contato%20via%20GitHub)
+- **LinkedIn:** [linkedin.com/in/rogermoraesdemoura](https://www.linkedin.com/in/rogermoraesdemoura/)
+- **WhatsApp:** [Iniciar conversa](https://wa.link/3co9ze)
+
+---
+
+<p align="center"><sub>Desenvolvimento orientado à clareza, à segurança e à melhoria contínua.</sub></p>
